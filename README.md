@@ -1,4 +1,4 @@
-place the appropriate script for your operating system in the directory with the binaries, probably:
+Place the appropriate script for your operating system in the directory with the binaries, probably:
 ../SteamLibrary/steamapps/common/KINGDOM HEARTS III/KINGDOM HEARTS III/Binaries/Win64/
 
 Run the script with your desired resolution e.g.
